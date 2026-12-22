@@ -1,0 +1,25 @@
+# Environment files & credentials
+.env
+.env.*
+!.env.example
+*.b64
+*firebase-adminsdk*.json
+service-account*.json
+service_account*.json
+
+# Binaries & build artifacts
+/go-fcm-token-generator
+/go-fcm-token-generator.exe
+bin/
+dist/
+
+# Test & coverage output
+*.test
+*.out
+coverage.*
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

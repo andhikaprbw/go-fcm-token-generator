@@ -1,4 +1,4 @@
-module go-fcm-token-generator
+module github.com/andhikaprbw/go-fcm-token-generator
 
 go 1.23.0
 
